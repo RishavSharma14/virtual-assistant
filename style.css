@@ -1,0 +1,138 @@
+ @import url('https://fonts.googleapis.com/css2?family=Protest+Guerrilla&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  text-align: center;
+  font-family: "Protest Guerrilla", sans-serif;
+  padding: 20px;
+}
+
+/* HEADER */
+#logo {
+  width: 18vw;
+  max-width: 180px;
+  min-width: 100px;
+  border-radius: 50%;
+}
+
+h1 {
+  color: aliceblue;
+  font-size: 2rem;
+  line-height: 1.4;
+}
+
+#name {
+  color: rgb(212, 43, 122);
+  font-size: 2.5rem;
+}
+
+#va {
+  color: rgb(43, 206, 212);
+  font-size: 2.5rem;
+}
+
+/* MAIN CONTENT */
+#voice {
+  width: 120px;
+  display: none;
+}
+
+#btn {
+  width: 30%;
+  max-width: 300px;
+  min-width: 180px;
+  background: linear-gradient(to right, rgb(21, 145, 207), rgb(201, 41, 116));
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 1.2rem;
+  border-radius: 25px;
+  color: white;
+  border: none;
+  box-shadow: 0 0 10px rgb(21, 145, 207), 0 0 10px rgb(201, 41, 116);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#btn:hover {
+  box-shadow: 0 0 20px rgb(21, 145, 207), 0 0 20px rgb(201, 41, 116);
+  transform: scale(1.05);
+}
+
+#mic-icon {
+  width: 25px;
+}
+
+/* 📱 MOBILE (max-width: 480px) */
+@media (max-width: 480px) {
+  body {
+    gap: 1rem;
+    padding: 15px;
+    justify-content: flex-start;
+  }
+
+  #logo {
+    width: 40vw;
+    margin-top: 20px;
+  }
+
+  h1 {
+    font-size: 1.3rem;
+  }
+
+  #name,
+  #va {
+    font-size: 1.5rem;
+  }
+
+  #btn {
+    width: 80%;
+    font-size: 1rem;
+    padding: 10px;
+    border-radius: 20px;
+  }
+
+  #mic-icon {
+    width: 20px;
+  }
+
+  #voice {
+    width: 90px;
+  }
+}
+
+/* 💻 LAPTOP (min-width: 1024px) */
+@media (min-width: 1024px) {
+  #logo {
+    width: 15vw;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  #name,
+  #va {
+    font-size: 2.8rem;
+  }
+
+  #btn {
+    width: 25%;
+    font-size: 1.1rem;
+  }
+}
